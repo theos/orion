@@ -6,7 +6,7 @@
 <a href="https://github.com/theos/orion/releases">Changelogs</a> –
 <a href="https://github.com/theos/theos/wiki/Help">Get Help</a> –
 <a href="https://twitter.com/theosdev">@theosdev</a> –
-<a href="https://iphonedevwiki.net/index.php/How_to_use_IRC">IRC</a>
+<a href="https://theapplewiki.com/wiki/Dev:Getting_Help">IRC</a>
 </p>
 
 ## About

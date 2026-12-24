@@ -65,8 +65,8 @@ NIC will create a directory with the same name as your tweak. `cd` into this dir
 The number of files might seem daunting at first, but each one has a specific purpose which you'll quickly come to learn. Here's a brief description:
 
 - `Makefile`: This file is the keystone of any Theos project. It describes how your tweak should be built, including the list of source files as well as the flags that should be passed to the compiler.
-- `MyTweak.plist`: This is the [CydiaSubstrate bundle filter](https://iphonedevwiki.net/index.php/Cydia_Substrate#Filters) for your tweak. It tells CydiaSubstrate (or an equivalent tweak loader) which processes your tweak should be loaded into.
-- `control`:  The Debian [control file](https://iphonedevwiki.net/index.php/Packaging#Control_file) which describes your tweak's .deb package to package managers.
+- `MyTweak.plist`: This is the [CydiaSubstrate bundle filter](https://theapplewiki.com/wiki/Dev:Cydia_Substrate#Filters) for your tweak. It tells CydiaSubstrate (or an equivalent tweak loader) which processes your tweak should be loaded into.
+- `control`:  The Debian [control file](https://theapplewiki.com/wiki/Dev:Packaging#Control_file) which describes your tweak's .deb package to package managers.
 - `Package.swift`: This file is **not** used by Theos itself, but it provides SourceKit with an equivalent description of your project in order to enable code completion.
 - `Sources`: This is where your source code goes. C/Objective-C files (`.m`, `.mm`, `.c`, `.cpp`) go in the folder with the `C` suffix, and Swift/Orion files (`.swift`, `.x.swift`) go into the folder without the suffix. Theos will automatically find these files while building your tweak, so you need not manually specify them in the `Makefile`.
 
